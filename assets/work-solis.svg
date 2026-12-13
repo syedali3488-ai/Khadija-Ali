@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <rect width="800" height="550" fill="#ECE4D8"/>
+  <rect x="64" y="54" width="380" height="442" rx="6" fill="#FAF7F2" stroke="#D8CEC0" stroke-width="1.5"/>
+  <rect x="96" y="88" width="110" height="2" fill="#C85A32"/>
+  <text x="96" y="132" font-family="Georgia, serif" font-size="36" font-weight="600" fill="#181512" letter-spacing="-0.5">MAISON SOLIS</text>
+  <text x="96" y="158" font-family="sans-serif" font-size="11" font-weight="600" fill="#7A6F64" letter-spacing="3">ARCHITECTURE &amp; SPATIAL IDENTITY</text>
+  <rect x="96" y="190" width="316" height="190" rx="4" fill="#F2ECE2"/>
+  <circle cx="254" cy="285" r="58" stroke="#C85A32" stroke-width="1.5"/>
+  <text x="254" y="294" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#181512">MS</text>
+  <rect x="96" y="408" width="160" height="8" rx="4" fill="#181512" opacity="0.8"/>
+  <rect x="96" y="426" width="240" height="6" rx="3" fill="#867D75" opacity="0.45"/>
+  <rect x="96" y="442" width="190" height="6" rx="3" fill="#867D75" opacity="0.45"/>
+
+  <rect x="478" y="88" width="258" height="170" rx="8" fill="#181512"/>
+  <circle cx="534" cy="148" r="24" stroke="#D4A373" stroke-width="1.5"/>
+  <text x="534" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#FAF7F2">MS</text>
+  <text x="510" y="206" font-family="sans-serif" font-size="10" font-weight="600" fill="#D4A373" letter-spacing="2">BRAND MONOGRAM</text>
+  <text x="510" y="226" font-family="sans-serif" font-size="11" fill="#C2B8AE">Cotton 600gsm Blind Emboss</text>
+
+  <rect x="478" y="284" width="258" height="212" rx="8" fill="#FAF7F2" stroke="#D8CEC0" stroke-width="1.5"/>
+  <text x="506" y="322" font-family="sans-serif" font-size="10" font-weight="700" fill="#867D75" letter-spacing="2">PALETTE SYSTEM</text>
+  <rect x="506" y="344" width="60" height="60" rx="8" fill="#181512"/>
+  <rect x="577" y="344" width="60" height="60" rx="8" fill="#C85A32"/>
+  <rect x="648" y="344" width="60" height="60" rx="8" fill="#D4A373"/>
+  <text x="506" y="428" font-family="sans-serif" font-size="10" fill="#5C544D">#181512</text>
+  <text x="577" y="428" font-family="sans-serif" font-size="10" fill="#5C544D">#C85A32</text>
+  <text x="648" y="428" font-family="sans-serif" font-size="10" fill="#5C544D">#D4A373</text>
+  <rect x="506" y="450" width="202" height="18" rx="9" fill="#F2ECE2"/>
+  <rect x="506" y="450" width="134" height="18" rx="9" fill="#C85A32" opacity="0.85"/>
+</svg>
